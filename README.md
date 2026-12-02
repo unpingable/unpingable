@@ -2,11 +2,15 @@
 
 **Independent research and software development in systems, formal methods, and governed computation.**
 
+Unpingable is the independent research and development project of James Beck.
+
 What happens when software produces the right result for the wrong reason? When a process is replaced, a credential is revoked, an operation loses its acknowledgement, or the evidence supporting a decision turns out to be wrong?
 
 Unpingable explores these problems through operating systems, machine-checked proofs, operational infrastructure, and working software. The common thread is building systems that preserve the distinction between **what is possible, what is authorized, what happened, and what remains owed.**
 
 [Project website](https://unpingable.com/) · [Papers and working notes](https://github.com/unpingable/papers) · [Lean research release (DOI)](https://doi.org/10.5281/zenodo.20369489)
+
+**Start here** · [ABSD developer preview and quickstart](https://github.com/unpingable/absd/blob/main/QUICKSTART.md) · [Constellation recovery demonstration](https://unpingable.com/constellation/#demo) · [Plain-language introduction to the Lean models](https://github.com/unpingable/lean/blob/main/docs/PLAIN-LANGUAGE-SUMMARY.md)
 
 ## Systems and research
 
@@ -33,5 +37,3 @@ Start with a question. State the assumptions. Build a specimen that can fail. Pr
 This is an independent, developer-directed project. AI coding agents are used extensively in implementation and review. Automated review is not independent human scrutiny; formal results establish properties of their stated models, and runtime claims require their own evidence. Projects range from exploratory research to running public services. Each repository describes its own status and limitations.
 
 Technical criticism, counterexamples, replication attempts, and questions are welcome. Open an issue in the relevant repository or start with the [project website](https://unpingable.com/).
-
-*When you're going to audit the world, don't ask for permission. Ask for receipts.*
