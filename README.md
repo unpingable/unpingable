@@ -2,7 +2,7 @@
 
 **Independent research and software development in systems, formal methods, and governed computation.**
 
-Unpingable is the independent research and development project of James Beck.
+Unpingable is the independent research and development project of [James Beck](https://github.com/beckness).
 
 What happens when software produces the right result for the wrong reason? When a process is replaced, a credential is revoked, an operation loses its acknowledgement, or the evidence supporting a decision turns out to be wrong?
 
